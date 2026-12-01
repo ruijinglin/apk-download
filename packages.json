@@ -7,12 +7,12 @@
         "debug": [
           {
             "version": "5.1.7",
-            "filename": "SmartNaira_debug_5.1.7_20261129.apk",
-            "description": "debug",
+            "filename": "SmartNaira_debug_5.1.7_20261201.apk",
+            "description": "新增问题反馈页（含图片上传）",
             "buildType": "debug",
-            "size": 31918005,
-            "uploadTime": "2026-11-29T02:25:47Z",
-            "downloadUrl": "apks/SmartNaira/debug/SmartNaira_debug_5.1.7_20261129.apk"
+            "size": 32069039,
+            "uploadTime": "2026-12-01T06:58:04Z",
+            "downloadUrl": "apks/SmartNaira/debug/SmartNaira_debug_5.1.7_20261201.apk"
           },
           {
             "version": "5.1.6",
