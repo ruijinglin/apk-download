@@ -53,12 +53,12 @@
         "debug": [
           {
             "version": "1.1.6",
-            "filename": "skylend_debug_v1.1.6_20261129.apk",
+            "filename": "skylend_debug_v1.1.6_20261201.apk",
             "description": "debug",
             "buildType": "debug",
-            "size": 18546189,
-            "uploadTime": "2026-11-29T02:25:24Z",
-            "downloadUrl": "apks/SkyLend/debug/skylend_debug_v1.1.6_20261129.apk"
+            "size": 18659125,
+            "uploadTime": "2026-12-01T06:56:38Z",
+            "downloadUrl": "apks/SkyLend/debug/skylend_debug_v1.1.6_20261201.apk"
           },
           {
             "version": "1.1.5",
