@@ -91,6 +91,15 @@
         "release": [
           {
             "version": "1.1.6",
+            "filename": "skylend_release_v1.1.6_code7_20261206.apk",
+            "description": "release APK (versionCode 7)",
+            "buildType": "release",
+            "size": 10861933,
+            "uploadTime": "2026-12-06T08:33:39Z",
+            "downloadUrl": "apks/SkyLend/release/skylend_release_v1.1.6_code7_20261206.apk"
+          },
+          {
+            "version": "1.1.6",
             "filename": "skylend_release_v1.1.6_code7_20261206.aab",
             "description": "release AAB (versionCode 7)",
             "buildType": "release",
