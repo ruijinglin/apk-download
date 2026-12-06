@@ -36,12 +36,12 @@
         "release": [
           {
             "version": "5.1.7",
-            "filename": "SmartNaira_release_5.1.7_517_20261206.aab",
-            "description": "release AAB (versionCode 517)",
+            "filename": "SmartNaira_release_5.1.7_20261206.apk",
+            "description": "release APK (versionCode 517)",
             "buildType": "release",
-            "size": 15622827,
-            "uploadTime": "2026-12-06T08:23:29Z",
-            "downloadUrl": "apks/SmartNaira/release/SmartNaira_release_5.1.7_517_20261206.aab"
+            "size": 15773205,
+            "uploadTime": "2026-12-06T08:32:46Z",
+            "downloadUrl": "apks/SmartNaira/release/SmartNaira_release_5.1.7_20261206.apk"
           },
           {
             "version": "5.1.5",
