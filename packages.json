@@ -127,6 +127,37 @@
           }
         ]
       }
+    },
+    "SmartNaira-Flutter": {
+      "name": "SmartNaira-Flutter",
+      "description": "SmartNaira Flutter 客户端",
+      "builds": {},
+      "channels": {
+        "android": {
+          "builds": {
+            "release": [],
+            "debug": [
+              {
+                "version": "1.0.0+1",
+                "filename": "SmartNaira-Flutter_android_debug_1.0.0+1.apk",
+                "artifactType": "apk",
+                "description": "ARM64 debug APK（versionCode 2001，staging 环境）",
+                "buildType": "debug",
+                "size": 76886803,
+                "uploadTime": "2026-12-13T11:58:42Z",
+                "downloadUrl": "apks/SmartNaira-Flutter/android/debug/SmartNaira-Flutter_android_debug_1.0.0+1.apk",
+                "channel": "android"
+              }
+            ]
+          }
+        },
+        "ios": {
+          "builds": {
+            "release": [],
+            "debug": []
+          }
+        }
+      }
     }
   }
 }

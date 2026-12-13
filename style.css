@@ -219,6 +219,8 @@ body {
 .build-tab:hover { color: var(--text-primary); background: var(--bg-hover); }
 .build-tab.active { background: var(--accent); color: #fff; }
 
+.channel-tabs { width: fit-content; max-width: 100%; margin-bottom: 12px; }
+.channel-tabs .build-tab.active { background: #0ea5e9; }
 .tab-count {
   display: inline-block;
   background: rgba(255,255,255,0.15);
